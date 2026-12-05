@@ -220,8 +220,8 @@ class CoreScope:
         return out
 
     def packet_url(self, packet_hash: str) -> str:
-        """CoreScope's page for one packet: every observer that heard it and
-        the path each copy took."""
+        """CoreScope's map view for one packet, with every observed path of
+        it drawn (``paths=all`` needs CoreScope 3.17.0 or newer)."""
         return "%s/#/map?packet=%s&paths=all" % (self.base, str(packet_hash).strip().upper())
 
     def observations(self, packet_hash: str) -> Optional[List[Dict[str, Any]]]:
