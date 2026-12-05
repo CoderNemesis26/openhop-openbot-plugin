@@ -261,7 +261,7 @@ same channel or DM, in the same region:
 `@[<sender>] <N> routes to <M> observers, <lo>-<hi> hops[, <D> direct] <link>`.
 A route is one observer and one distinct hop chain; observations with
 `direction: "tx"` or an unreadable `path_json` are skipped. The link is
-`<base_url>/#/packet/<PACKET HASH>`, shortened like `{path}`'s, dropped
+`<base_url>/#/map?packet=<PACKET HASH>&paths=all`, shortened like `{path}`'s, dropped
 whole if it does not fit. A 404 answers `no CoreScope observer reported
 hearing that`; any other failure answers `CoreScope lookup failed, try again
 later`. No packet hash (unmatched frame, or a dry run) answers `can't trace

@@ -222,7 +222,7 @@ class CoreScope:
     def packet_url(self, packet_hash: str) -> str:
         """CoreScope's page for one packet: every observer that heard it and
         the path each copy took."""
-        return "%s/#/packet/%s" % (self.base, str(packet_hash).strip().upper())
+        return "%s/#/map?packet=%s&paths=all" % (self.base, str(packet_hash).strip().upper())
 
     def observations(self, packet_hash: str) -> Optional[List[Dict[str, Any]]]:
         """Every copy of one packet CoreScope's observers heard, as
